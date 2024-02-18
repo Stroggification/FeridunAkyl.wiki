@@ -1,3 +1,7 @@
+
+![image](https://github.com/Stroggification/FeridunAkyl/assets/110213913/23841782-7b1b-4f1d-8c57-a147378d564c)
+
+
 # Torrent Clients
 Torrent protocol is created to share files without a centralized authority in a peer-to-peer(P2P) way. To send and receive files user must use torrent clients. The torrent technology is proposed by programmed Bram Cohan at University at Buffalo in year 2001. 
 
