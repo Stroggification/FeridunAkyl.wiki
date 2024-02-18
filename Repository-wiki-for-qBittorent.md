@@ -11,6 +11,9 @@ The first available versions of torrent clients were primitive compared to today
 
 "Besides its open-source nature, qBittorrent has lots of advantages compared to its counterparts, such as low resource allocation. Additionally, qBittorrent can also be used as a torrent tracker as it comes with an embedded tracker, which is disabled by default. qBittorrent also supports RSS feeds and has a torrent search engine. You can even run external programs on it, like your own scripts to pair the client with a VPN.
 
+# Customize Options.
+qBittorent can be customized by changing themes and adding plugins. It comes with its own file format ".qbttheme" to create new themes. Unofficial plugins such as search plugins for private torrent trackers can also be used with the qBittorent.
+
 [Git qBittorent](https://github.com/qbittorrent/qBittorrent)
 
 [Offical Site](https://www.qbittorrent.org/)
