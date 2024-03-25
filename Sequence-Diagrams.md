@@ -5,3 +5,4 @@
 # User Registration Sequence Diagram
 ![image](https://github.com/Stroggification/FeridunAkyl/assets/110213913/01604f6d-bc6f-4eae-85a0-9e70c5f510e8)
 # Managing Community Sequence Diagram
+![image](https://github.com/Stroggification/FeridunAkyl/assets/110213913/6b7d9abb-5241-4a0c-a7fa-0a69891352b5)
