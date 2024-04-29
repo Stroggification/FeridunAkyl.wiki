@@ -31,6 +31,22 @@ Welcome to the project milestone report for Community Application. This report p
 -spring.datasource.username= yourDBusername
 
 -spring.datasource.password= yourDBPassword
+## Dockerizing the application
+ - Instead of running locally you can also run the application in containers 
+ - Download docker desktop for windows
+ - If you are on Linux Docker is already installed on Linux 
+ - pull the repository 
+ - Got to your directory where you store the source code cd /your app location
+ - Build to application with maven to create the .jar file: mvn clean package
+ - maven will create a jar file in /target
+ - Go docker file location using cd/ docker file location its in the project file by default
+ - Docker file and docker-compose are already present you just need to run docker-compose up --build command 
+ - Docker will initialize your containers and your application will be running
+  
+
+ 
+
+
 ## Milestone Progress
 
 ### What is Done and Status
