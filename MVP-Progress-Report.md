@@ -23,7 +23,9 @@ Welcome to the project milestone report for Community Application. This report p
 - Run the application locally using Intellije or any other IDE of your choice.
 ##### Instructions to Create Database
 - Our application is built using the mySQL database you can also use different relational databases such as PostgreSQL
+
 - Default database configuration is as follows fill the fields based on your local db
+
 -spring.datasource.url= jdbc:mysql://localhost:3306/yourDBname
 
 -spring.datasource.username= yourDBusername
