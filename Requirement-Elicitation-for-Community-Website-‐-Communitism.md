@@ -10,6 +10,7 @@ We are trying to build a community website, that serves as a dynamic platform wh
 ### Search Functions
  * Users should be able to search for communities, posts and comments.
  * System shall provide additional recommendation to users based on their search results 
+ * User Should be able to list all the communities
 
 ### User Interactions
  * Users Should be able to create posts in communities
@@ -18,6 +19,8 @@ We are trying to build a community website, that serves as a dynamic platform wh
 ### Moderation
  * Communities must have moderators
  * Moderators should be able to ban people out of community
+ * Communities can be private and public
+ * Community Specific Post Templates 
 
 ## Non-Functional Requirements
 
