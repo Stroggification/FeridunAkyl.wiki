@@ -18,10 +18,15 @@ Welcome to the project milestone report for Community Application. This report p
 - mvn clean package
 -java -jar target/"application-name".jar(you can change application name in application.properties)
 - the application will be runnig on http://localhost:8080
-
+### Instructions to Build the Application
 - Alternatively, you can manually download the code from the GitHub Repository and open it in your IDE such as IntelliJ IDEA, which will automatically configure the project.
 - Run the application locally using Intellije or any other IDE of your choice.
-
+##### Instructions to Create Database
+- Our application is built using the mySQL database you can also use different relational databases such as PostgreSQL
+- Default database configuration is as follows fill the fields based on your local db
+-spring.datasource.url= jdbc:mysql://localhost:3306/yourDBname
+-spring.datasource.username= yourDBusername
+-spring.datasource.password= yourDBPassword
 ## Milestone Progress
 
 ### What is Done and Status
@@ -30,7 +35,7 @@ Status of the requirements implementation and what's done on the current build:
 - **User Registration:**
   - Users can register for the application using a registration form.
   - Registration details include username or email address, first name, last name, and password.
-  - Registered users are saved to the database using JPA repository, and a unique ID is assigned to every user in the database durşng creation.
+  - Registered users are saved to the database using JPA repository, and a unique ID is assigned to every user in the database during creation.
 
 - **User Login:**
   - Users can log in using their credentials.
