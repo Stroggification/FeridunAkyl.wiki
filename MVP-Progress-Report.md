@@ -21,7 +21,7 @@ Welcome to the project milestone report for Community Application. This report p
 ### Instructions to Build the Application
 - Alternatively, you can manually download the code from the GitHub Repository and open it in your IDE such as IntelliJ IDEA, which will automatically configure the project.
 - Run the application locally using Intellije or any other IDE of your choice.
-##### Instructions to Create Database
+### Instructions to Create Database
 - Our application is built using the mySQL database you can also use different relational databases such as PostgreSQL
 
 - Default database configuration is as follows fill the fields based on your local db
