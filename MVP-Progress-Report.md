@@ -25,7 +25,9 @@ Welcome to the project milestone report for Community Application. This report p
 - Our application is built using the mySQL database you can also use different relational databases such as PostgreSQL
 - Default database configuration is as follows fill the fields based on your local db
 -spring.datasource.url= jdbc:mysql://localhost:3306/yourDBname
+
 -spring.datasource.username= yourDBusername
+
 -spring.datasource.password= yourDBPassword
 ## Milestone Progress
 
