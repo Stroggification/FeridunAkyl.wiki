@@ -62,6 +62,7 @@ Status of the requirements implementation and what's done on the current build:
 
 - **User Authentication:**
   - Users are authenticated using "Basic Authentication." mechanism.
+  - After having difficulties with the "Basic Authentication" i went for the "Session-Based Authentication" which is easier to implement.
   - Spring Security 6 is used for implementing the necessary authentication mechanism. 
   - Spring Security 6 is the latest version of Spring Security, which can be seen in the `pom.xml` file in the project folders.
 
