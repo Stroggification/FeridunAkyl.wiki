@@ -110,3 +110,12 @@ We have managed to create a working MVC application using Spring Boot, JPA Hiber
 ![home page](https://github.com/Stroggification/FeridunAkyl/assets/110213913/1e36cfd3-5805-43cc-bb67-63f6fe90e426)
 ![community create](https://github.com/Stroggification/FeridunAkyl/assets/110213913/7ab8846e-8966-45a6-adfe-46f929a4ffff)
 
+## Deployment
+## Dockerized application running on local docker engine
+![container](https://github.com/Stroggification/FeridunAkyl/assets/110213913/33e96841-f883-47b9-a2fd-5d15c80038ea)
+### Application running on an AWS EC2 instance 
+![deployment](https://github.com/Stroggification/FeridunAkyl/assets/110213913/12a7fe21-89ed-4cdc-8141-0298b76e2bba)
+
+
+
+
