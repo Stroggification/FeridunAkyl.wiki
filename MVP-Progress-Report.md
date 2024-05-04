@@ -6,6 +6,7 @@ Welcome to the project milestone report for Community Application. This report p
 ### Links
 - GitHub Repository: [Link](https://github.com/Stroggification/FeridunAkyl)
 - Deployment Link: [Link](http://50.19.183.241:8080/login)
+(use "test" for username and "test" for password to login the application. or you can always register!!)
 
 ### Instructions to Build the Application
 - Ensure that Java Development Kit (JDK) 17 is installed on your system.
