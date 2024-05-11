@@ -15,13 +15,20 @@ We are trying to build a community website, that serves as a dynamic platform wh
 ### User Interactions
  * Users Should be able to create posts in communities
  * Users Users can comment on posts
+ * Users can delete their profiles
+ * Users can edit their profiles
+ * users can view communities
+ * Users can subscribe/unsubscribe to communities
 
 ### Moderation
  * Communities must have moderators
  * Moderators should be able to ban people out of community
  * Communities can be private and public
  * Community Specific Post Templates 
-
+ * Communities has owners 
+ * Creator is assigned as an owner during the creation of the community
+ * Posts are listed under community page
+ * Communities should include a members list
 ## Non-Functional Requirements
 
 ### Security
