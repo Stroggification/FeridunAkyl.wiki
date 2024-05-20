@@ -10,3 +10,4 @@
 | Deployment URL        | [Click here Deployment link](http://52.73.150.64:8080/login)     | 
 
 For testing the application; USERNAME: test PASSWORD: test 
+Community owner USERNAME: CelalSengor_ITU PASSWORD 123
