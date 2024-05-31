@@ -7,7 +7,7 @@
 | Wiki page         | [Click here for wiki page link](https://github.com/Stroggification/FeridunAkyl/wiki)      |
 | Repository        | [Click here Repository link](https://github.com/Stroggification/FeridunAkyl)     |
 | Tag Version        | [Click here Tag version URL](https://github.com/Stroggification/FeridunAkyl/tree/v0.9)     | 
-| Deployment URL        | [Click here Deployment link](http://52.73.150.64:8080/login)     | 
+| Deployment URL        | [Click here Deployment link](http://18.212.79.105:8080/)     | 
 
 For testing the application; USERNAME: test PASSWORD: test 
 Community owner USERNAME: CelalSengor_ITU PASSWORD 123
